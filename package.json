@@ -1,0 +1,22 @@
+{
+  "name": "pesu_rr_aiml_b_p13_an_online_food_delivery_system_zomaclone",
+  "version": "1.0.0",
+  "description": "**Project ID:** P13  \r **Course:** UE23CS341A  \r **Academic Year:** 2025  \r **Semester:** 5th Sem  \r **Campus:** RR  \r **Branch:** AIML  \r **Section:** B  \r **Team:** ZomaClone",
+  "main": "index.js",
+  "scripts": {
+    "lint": "eslint .",
+    "test:coverage": "jest --coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pestechnology/PESU_RR_AIML_B_P13_An_online_food_delivery_system_ZomaClone.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/pestechnology/PESU_RR_AIML_B_P13_An_online_food_delivery_system_ZomaClone/issues"
+  },
+  "homepage": "https://github.com/pestechnology/PESU_RR_AIML_B_P13_An_online_food_delivery_system_ZomaClone#readme"
+}

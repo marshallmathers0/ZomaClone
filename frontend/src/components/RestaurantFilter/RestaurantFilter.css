@@ -1,0 +1,133 @@
+.restaurant-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.restaurant-filter h1 {
+  color: #262626;
+  font-weight: 600;
+}
+
+.restaurant-filter-text {
+  color: #808080;
+  max-width: 60%;
+  line-height: 1.6;
+}
+
+.restaurant-filter-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.restaurant-filter-item {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.restaurant-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.restaurant-filter-item:hover .restaurant-card {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.restaurant-filter-item.active .restaurant-card {
+  border: 2px solid tomato;
+  box-shadow: 0 4px 16px rgba(255, 99, 71, 0.3);
+}
+
+.restaurant-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.restaurant-icon {
+  width: 100%;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 80px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.restaurant-info {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.restaurant-info h3 {
+  margin: 0;
+  color: #262626;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.restaurant-info p {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.4;
+  flex: 1;
+}
+
+.restaurant-meta {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
+
+.restaurant-meta span {
+  font-size: 13px;
+  color: #333;
+  font-weight: 500;
+}
+
+.rating {
+  color: #ff9529;
+}
+
+.delivery-time {
+  color: #49557e;
+}
+
+.restaurant-filter hr {
+  height: 2px;
+  background-color: #e2e2e2;
+  border: none;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .restaurant-filter-text {
+    max-width: 100%;
+  }
+
+  .restaurant-filter-list {
+    grid-template-columns: 1fr;
+  }
+
+  .restaurant-card img,
+  .restaurant-icon {
+    height: 150px;
+  }
+}
